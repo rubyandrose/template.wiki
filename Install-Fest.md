@@ -34,8 +34,17 @@ The following instructions will setup your laptop with the software and develope
 
 	```
 	brew update
+	```
+	
+	```
 	brew install rbenv
+	```
+	
+	```
 	echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+	```
+	
+	```
 	source ~/.bash_profile
 	```
 	
@@ -49,6 +58,9 @@ The following instructions will setup your laptop with the software and develope
 	
 	```
 	brew install curl-ca-bundle
+	```
+	
+	```
 	cp /usr/local/opt/curl-ca-bundle/share/ca-bundle.crt `ruby -ropenssl -e 'puts OpenSSL::X509::DEFAULT_CERT_FILE'`
 	```
 
