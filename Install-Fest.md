@@ -48,7 +48,7 @@ The following instructions will setup your laptop with the software and develope
 	source ~/.bash_profile
 	```
 	
-4. Build Ruby with rbenv in the Terminal:
+4. Build Ruby with rbenv in the Terminal (this might take awhile):
 
 	```
 	rbenv install 2.3.1
