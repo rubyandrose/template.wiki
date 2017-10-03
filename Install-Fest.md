@@ -16,7 +16,7 @@ The following instructions will setup your laptop with the software and develope
 
 ## Developer Environment Setup
 
-1. Install **Command Line Tools** through the Terminal application:
+1. Install **Command Line Tools** through the Terminal application (you can find Terminal under `Applications/Utilities` on your laptop):
 
 	```
 	xcode-select --install
