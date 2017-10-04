@@ -29,6 +29,8 @@ The following instructions will setup your laptop with the software and develope
 	```
 	ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 	```
+
+	The Terminal application will ask for your laptop password. One thing to note is when typing in your password, the Terminal application will not show any characters being typed in.
   
 3. Install **rbenv** through the Terminal application:
 
