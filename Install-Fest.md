@@ -5,7 +5,7 @@ The following instructions will setup your laptop with the software and develope
 ## Steps
 
 1. Create a Github account ([link](https://github.com/join)).
-    - Once you have a Github username (or you already had one), slack me your Github username (@adrian).
+    - Once you have a Github username (or you already had one), slack me your Github username (@sophia or @leah).
 2. [Install the developer applications](#developer-applications) listed below
 3. Follow the steps to [setup your developer environment](#developer-environment-setup)
 	
