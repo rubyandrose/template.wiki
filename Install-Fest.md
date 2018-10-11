@@ -11,7 +11,6 @@ The following instructions will setup your laptop with the software and develope
 	
 ## Developer Applications
 
-- [Atom text editor](https://atom.io/)
 - [Sublime text editor](https://www.sublimetext.com/)
 
 ## Developer Environment Setup
